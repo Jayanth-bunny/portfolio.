@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jayanth Miryala - Aspiring Software Engineer & B.Tech CSE Student Portfolio. Exploring Django, React, Python, and DSA.">
+    <meta name="keywords" content="Jayanth Miryala, Portfolio, Python Developer, Django, React, CSE Student, Software Engineer, Resume, Projects">
+    <title>Jayanth Miryala | Aspiring Software Engineer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Custom Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="logo-spinner"></div>
+            <div class="loader-text">Initializing Portfolio...</div>
+        </div>
+    </div>
+
+    <!-- Background Orbs for Glow Effect -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-code">&lt;</span>JM<span class="logo-code"> /&gt;</span>
+            </a>
+            
+            <!-- Mobile Menu Toggle Button -->
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <nav class="nav-links">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+                <a href="#contact" class="nav-link nav-btn">Contact Me</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="section-container hero-grid">
+                <div class="hero-info animate-fade-in-up">
+                    <div class="badge-container">
+                        <span class="badge">Open for Internship & Placement Opportunities</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="text-gradient">Jayanth Miryala</span>
+                    </h1>
+                    <h2 class="hero-subtitle">Aspiring Software Engineer</h2>
+                    <p class="hero-tagline">B.Tech CSE Student | Python | Django | DSA | Web Development</p>
+                    <p class="hero-description">
+                        Passionate Computer Science student focused on building scalable web applications and solving real-world problems through technology.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="resume.pdf" download="Jayanth_Miryala_Resume.pdf" class="btn btn-primary">
+                            <i data-lucide="download"></i> Download Resume
+                        </a>
+                        <a href="#projects" class="btn btn-secondary">
+                            <i data-lucide="folder-git-2"></i> View Projects
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <i data-lucide="mail"></i> Contact Me
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual animate-fade-in">
+                    <div class="profile-frame">
+                        <div class="glass-bg"></div>
+                        <img src="assets/avatar.png" alt="Jayanth Miryala Profile Avatar" class="profile-image">
+                        <div class="floating-tech-card tech-1">
+                            <i data-lucide="code-2" class="tech-icon"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="floating-tech-card tech-2">
+                            <i data-lucide="database" class="tech-icon"></i>
+                            <span>Django</span>
+                        </div>
+                        <div class="floating-tech-card tech-3">
+                            <i data-lucide="layers" class="tech-icon"></i>
+                            <span>React</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll to About Me">
+                    <i data-lucide="mouse" class="mouse-icon"></i>
+                    <i data-lucide="chevron-down" class="arrow-icon"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Who I Am</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-card card-glass">
+                        <div class="card-icon-wrapper">
+                            <i data-lucide="graduation-cap"></i>
+                        </div>
+                        <h3>B.Tech Computer Science & Engineering Student</h3>
+                        <p class="university">Malla Reddy Engineering College (MREC), Hyderabad</p>
+                        <ul class="about-details">
+                            <li>
+                                <span class="detail-label"><i data-lucide="award"></i> B.Tech CGPA:</span>
+                                <span class="detail-value highlight">9.07</span>
+                            </li>
+                            <li>
+                                <span class="detail-label"><i data-lucide="calendar"></i> Expected Graduation:</span>
+                                <span class="detail-value">2027</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="about-card card-glass">
+                        <div class="card-icon-wrapper">
+                            <i data-lucide="sparkles"></i>
+                        </div>
+                        <h3>My Focus & Aspirations</h3>
+                        <p class="about-text">
+                            I possess a strong interest in Software Engineering, Backend Architectures, and Full Stack Development. I enjoy translating complex requirements into highly functional codebases.
+                        </p>
+                        <div class="currently-learning">
+                            <h4>Currently Leveling Up In:</h4>
+                            <div class="learning-tags">
+                                <span class="learning-tag">Python</span>
+                                <span class="learning-tag">Django</span>
+                                <span class="learning-tag">Flask</span>
+                                <span class="learning-tag">DSA</span>
+                                <span class="learning-tag">OOP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Tech Stack</span>
+                    <h2 class="section-title">Skills & Expertise</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="skills-grid">
+                    
+                    <!-- Languages -->
+                    <div class="skills-category-card card-glass">
+                        <h3 class="category-title"><i data-lucide="terminal"></i> Languages</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Python</span>
+                                </div>
+                                <div class="skill-level-bar"><div class="skill-level-fill" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">JavaScript</span>
+                                </div>
+                                <div class="skill-level-bar"><div class="skill-level-fill" style="width: 80%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">C</span>
+                                </div>
+                                <div class="skill-level-bar"><div class="skill-level-fill" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Java (Beginner)</span>
+                                </div>
+                                <div class="skill-level-bar"><div class="skill-level-fill" style="width: 65%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Frontend -->
+                    <div class="skills-category-card card-glass">
+                        <h3 class="category-title"><i data-lucide="layout"></i> Frontend</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">HTML / CSS</span>
+                                </div>
+                                <div class="skill-level-bar"><div class="skill-level-fill" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">React (Learning)</span>
+                                </div>
+                                <div class="skill-level-bar"><div class="skill-level-fill" style="width: 70%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend & Frameworks -->
+                    <div class="skills-category-card card-glass">
+                        <h3 class="category-title"><i data-lucide="server"></i> Frameworks</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Django</span>
+                                </div>
+                                <div class="skill-level-bar"><div class="skill-level-fill" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Flask</span>
+                                </div>
+                                <div class="skill-level-bar"><div class="skill-level-fill" style="width: 80%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Database & Concepts -->
+                    <div class="skills-category-card card-glass">
+                        <h3 class="category-title"><i data-lucide="database"></i> Databases & Core</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">MySQL</span>
+                                </div>
+                                <div class="skill-level-bar"><div class="skill-level-fill" style="width: 80%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">MongoDB</span>
+                                </div>
+                                <div class="skill-level-bar"><div class="skill-level-fill" style="width: 75%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Data Structures & Algorithms</span>
+                                </div>
+                                <div class="skill-level-bar"><div class="skill-level-fill" style="width: 80%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">OOP Concepts</span>
+                                </div>
+                                <div class="skill-level-bar"><div class="skill-level-fill" style="width: 85%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skills-category-card card-glass">
+                        <h3 class="category-title"><i data-lucide="wrench"></i> Tools & Editors</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Git</span>
+                                </div>
+                                <div class="skill-level-bar"><div class="skill-level-fill" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">GitHub</span>
+                                </div>
+                                <div class="skill-level-bar"><div class="skill-level-fill" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">VS Code</span>
+                                </div>
+                                <div class="skill-level-bar"><div class="skill-level-fill" style="width: 95%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Creative Space</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="projects-grid">
+                    
+                    <!-- Project 1: Agriserve -->
+                    <div class="project-card card-glass">
+                        <div class="project-image-placeholder">
+                            <div class="project-icon-glow"><i data-lucide="sprout"></i></div>
+                            <div class="project-mesh"></div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="project-tag">HTML/CSS/JS</span>
+                                <span class="project-tag">Python/Node.js</span>
+                                <span class="project-tag">Database</span>
+                            </div>
+                            <h3 class="project-title">Agriserve</h3>
+                            <p class="project-desc">
+                                AgriServe – Online Fertilizer & Worker Hiring Platform. A full stack application that helps farmers purchase agricultural products and hire field workers. Provides secure listings and profile tracking.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com/Jayanth-bunny" target="_blank" rel="noopener noreferrer" class="project-link"><i data-lucide="github"></i> Repository</a>
+                                <a href="#" class="project-link"><i data-lucide="external-link"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Movie Review Sentiment Analysis -->
+                    <div class="project-card card-glass">
+                        <div class="project-image-placeholder">
+                            <div class="project-icon-glow"><i data-lucide="brain-circuit"></i></div>
+                            <div class="project-mesh"></div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="project-tag">Python</span>
+                                <span class="project-tag">NLP</span>
+                                <span class="project-tag">Flask</span>
+                            </div>
+                            <h3 class="project-title">Movie Review Sentiment Analysis</h3>
+                            <p class="project-desc">
+                                Built a sentiment analysis system using Python and Natural Language Processing (NLP) to classify movie reviews as positive or negative. Applied text preprocessing and ML classifiers.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com/Jayanth-bunny" target="_blank" rel="noopener noreferrer" class="project-link"><i data-lucide="github"></i> Repository</a>
+                                <a href="#" class="project-link"><i data-lucide="external-link"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Student Management System -->
+                    <div class="project-card card-glass">
+                        <div class="project-image-placeholder">
+                            <div class="project-icon-glow"><i data-lucide="users"></i></div>
+                            <div class="project-mesh"></div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="project-tag">Flask/Django</span>
+                                <span class="project-tag">HTML/CSS/JS</span>
+                                <span class="project-tag">MySQL/MongoDB</span>
+                            </div>
+                            <h3 class="project-title">Student Management System</h3>
+                            <p class="project-desc">
+                                A comprehensive web application implementing full CRUD operations to manage student records. Features database integration, search facilities, and clean endpoints.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com/Jayanth-bunny" target="_blank" rel="noopener noreferrer" class="project-link"><i data-lucide="github"></i> Repository</a>
+                                <a href="#" class="project-link"><i data-lucide="external-link"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Achievements Section -->
+        <div class="split-section-container">
+            <!-- Education -->
+            <section id="education" class="education-section scroll-reveal">
+                <div class="section-container">
+                    <div class="section-header">
+                        <span class="section-subtitle">Academic Path</span>
+                        <h2 class="section-title">Education</h2>
+                        <div class="header-line"></div>
+                    </div>
+
+                    <div class="timeline-container">
+                        <!-- B.Tech -->
+                        <div class="timeline-item card-glass">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-meta">
+                                <span class="timeline-period">2023 - Present</span>
+                                <span class="timeline-tag">B.Tech</span>
+                            </div>
+                            <h3 class="timeline-title">B.Tech in Computer Science & Engineering</h3>
+                            <p class="timeline-institute">Malla Reddy Engineering College (MREC), Hyderabad</p>
+                            <p class="timeline-desc">
+                                Focusing on Core Subjects: Data Structures & Algorithms, Object-Oriented Programming (OOP), Databases, and Web Development.
+                            </p>
+                            <div class="timeline-score">
+                                <span class="score-label">CGPA:</span>
+                                <span class="score-value">9.07 / 10.0</span>
+                            </div>
+                        </div>
+
+                        <!-- Intermediate -->
+                        <div class="timeline-item card-glass">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-meta">
+                                <span class="timeline-period">2021 - 2023</span>
+                                <span class="timeline-tag">Intermediate (MPC)</span>
+                            </div>
+                            <h3 class="timeline-title">MPC (Maths, Physics, Chemistry)</h3>
+                            <p class="timeline-institute">Prgathi Jr. College, Nalgonda (NLG)</p>
+                            <div class="timeline-score">
+                                <span class="score-label">CPI:</span>
+                                <span class="score-value">9.61 / 10.0</span>
+                            </div>
+                        </div>
+
+                        <!-- Class X -->
+                        <div class="timeline-item card-glass">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-meta">
+                                <span class="timeline-period">2021</span>
+                                <span class="timeline-tag">SSC CBSE</span>
+                            </div>
+                            <h3 class="timeline-title">SSC (CBSE Tenth Class)</h3>
+                            <p class="timeline-institute">Shiva Shivani School, Nakrekal (NKL)</p>
+                            <div class="timeline-score">
+                                <span class="score-label">GPA:</span>
+                                <span class="score-value">10.0 / 10.0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Achievements -->
+            <section id="achievements" class="achievements-section scroll-reveal">
+                <div class="section-container">
+                    <div class="section-header">
+                        <span class="section-subtitle">Milestones</span>
+                        <h2 class="section-title">Achievements</h2>
+                        <div class="header-line"></div>
+                    </div>
+
+                    <div class="achievements-list">
+                        
+                        <div class="achievement-card card-glass">
+                            <div class="achievement-icon">
+                                <i data-lucide="code-2"></i>
+                            </div>
+                            <div class="achievement-content">
+                                <h3>Active Problem Solver</h3>
+                                <p>Consistently solving algorithmic puzzles on LeetCode. Strong focus on mastering arrays, trees, dynamic programming, and search algorithms.</p>
+                            </div>
+                        </div>
+
+                        <div class="achievement-card card-glass">
+                            <div class="achievement-icon">
+                                <i data-lucide="award"></i>
+                            </div>
+                            <div class="achievement-content">
+                                <h3>Microsoft Certified</h3>
+                                <p>Successfully earned the <strong>Microsoft Certified: Azure AI Fundamentals</strong> certification, verifying core AI and cloud computing concepts.</p>
+                            </div>
+                        </div>
+
+                        <div class="achievement-card card-glass">
+                            <div class="achievement-icon">
+                                <i data-lucide="star"></i>
+                            </div>
+                            <div class="achievement-content">
+                                <h3>Strong Academic Standing</h3>
+                                <p>Consistently maintaining high academic performances with B.Tech CGPA 9.07, Class XII CPI 9.61, and Class X GPA 10.0.</p>
+                            </div>
+                        </div>
+
+                        <div class="achievement-card card-glass">
+                            <div class="achievement-icon">
+                                <i data-lucide="git-branch"></i>
+                            </div>
+                            <div class="achievement-content">
+                                <h3>Full Stack Project Journey</h3>
+                                <p>Dedicated learner building project architectures with React, Flask, and Django, connecting frontend designs with complex databases.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Let's Connect</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    
+                    <!-- Contact Cards -->
+                    <div class="contact-info-container">
+                        <h3 class="contact-subtitle">Contact Information</h3>
+                        <p class="contact-intro">Feel free to reach out for internship opportunities, project collaborations, or technical discussions!</p>
+                        
+                        <div class="contact-channels">
+                            <a href="mailto:jayanthmiryala0544@gmail.com" class="contact-channel-card card-glass">
+                                <div class="channel-icon"><i data-lucide="mail"></i></div>
+                                <div class="channel-details">
+                                    <span class="channel-title">Email Me</span>
+                                    <span class="channel-link">jayanthmiryala0544@gmail.com</span>
+                                </div>
+                            </a>
+
+                            <a href="tel:+918919781143" class="contact-channel-card card-glass">
+                                <div class="channel-icon"><i data-lucide="phone"></i></div>
+                                <div class="channel-details">
+                                    <span class="channel-title">Call Me</span>
+                                    <span class="channel-link">+91 89197 81143</span>
+                                </div>
+                            </a>
+
+                            <a href="https://linkedin.com/in/jayanthmiryala" target="_blank" rel="noopener noreferrer" class="contact-channel-card card-glass">
+                                <div class="channel-icon"><i data-lucide="linkedin"></i></div>
+                                <div class="channel-details">
+                                    <span class="channel-title">LinkedIn</span>
+                                    <span class="channel-link">linkedin.com/in/jayanthmiryala</span>
+                                </div>
+                            </a>
+
+                            <a href="https://github.com/Jayanth-bunny" target="_blank" rel="noopener noreferrer" class="contact-channel-card card-glass">
+                                <div class="channel-icon"><i data-lucide="github"></i></div>
+                                <div class="channel-details">
+                                    <span class="channel-title">GitHub Profile</span>
+                                    <span class="channel-link">github.com/Jayanth-bunny</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container card-glass">
+                        <h3 class="contact-subtitle">Send a Message</h3>
+                        <form id="portfolio-contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="form-name">Your Name</label>
+                                <input type="text" id="form-name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Your Email</label>
+                                <input type="email" id="form-email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" placeholder="Inquiry / Opportunity" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" rows="5" placeholder="Write your message here..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <span>Send Message</span> <i data-lucide="send"></i>
+                            </button>
+                            <div id="form-feedback" class="form-feedback hidden"></div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-code">&lt;</span>JM<span class="logo-code"> /&gt;</span>
+                </a>
+                <p>Aspiring Software Engineer and Computer Science Engineering Student.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#achievements">Achievements</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-socials">
+                <h4>Connect</h4>
+                <div class="social-icons">
+                    <a href="https://linkedin.com/in/jayanthmiryala" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                    <a href="https://github.com/Jayanth-bunny" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i data-lucide="github"></i></a>
+                    <a href="mailto:jayanthmiryala0544@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Jayanth Miryala. All Rights Reserved. Built with <span class="heart">&hearts;</span> and code.</p>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
